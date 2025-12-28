@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif, system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue';
+    box-sizing: border-box;
+    color: white;
+}
+
+
+body {
+    background-color: rgb(234, 247, 255);
+}
+
+.card {
+    width: 90%;
+    max-width: 480px;
+    background-image: linear-gradient(rgb(144, 209, 255), rgb(40, 128, 201));
+    color: rgb(14, 75, 124);
+    margin: 100px auto 0;
+    border-radius: 15px;
+    padding: 25px 30px;
+    text-align: center;
+    box-shadow: 4px 4px 8px rgb(195, 195, 195);
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    border-radius: 55px;
+    height: 60px;
+    margin: 15px 0 40px 0;
+}
+
+.search input {
+    width: 100px;
+    border: 0;
+    outline: 0;
+    color: rgb(15, 15, 15);
+    padding: 10px 15px;
+    height: 100%;
+    border-radius: 55px;
+    font-size: 22px;
+    flex: 1;
+}
+
+.search button {
+    border: 0;
+    outline: 0;
+    background-color: rgb(225, 225, 225);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 5px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.search button:hover {
+    background-color: rgb(144, 209, 255);
+}
+
+.search button img {
+    width: 22px;
+}
+
+.temperature {
+    display: flex;
+    margin-top: 25px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.left {
+    width: 60%;
+    text-align: left;
+}
+
+.left img {
+    width: 35%;
+}
+
+.left h1 {
+    font-size: 32px;
+    margin-top: 6px;
+}
+
+.left p {
+    font-size: 22px;
+    font-style: italic;
+    margin-top: 6px;
+}
+
+.right {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.right p {
+    margin-bottom: 6px;
+    font-size: 18px;
+}
+
+.right h1 {
+    font-size: 65px;
+}
+
+.details {
+    display: flex;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    justify-content: space-between;
+}
+
+.column {
+    width: 48%;
+    display: flex;
+    background-color: rgb(96, 174, 238);
+    border-radius: 12px;
+    padding: 10px 0;
+}
+
+.column img {
+    width: 50px;
+    height: 50px;
+    margin-left: 6px;
+}
+
+.column div {
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.humidity {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.wind {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+
+
+
+@media (max-width: 480px) {
+
+    .card {
+        margin: 75px auto 0;
+    }
+
+    .search {
+        height: 50px;
+    }
+
+    .search input {
+        font-size: 18px;
+    }
+
+    .search button {
+        height: 40px;
+        width: 40px;
+    }
+
+    .right h1 {
+        font-size: 55px;
+    }
+
+    .right p {
+        font-size: 16px;
+    }
+
+    .details {
+        flex-direction: column;
+        margin-top: 5px;
+    }
+
+    .column {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .column div {
+        font-size: 16px;
+    }
+
+    .search button img {
+        width: 18px;
+    }
+
+
+}
+
+
+@media (max-width: 420px) {
+
+    .right h1 {
+        font-size: 45px;
+    }
+
+    .left img {
+        width: 45%;
+    }
+
+    .left h1 {
+        font-size: 28px;
+    }
+
+    .left p {
+        font-size: 20px;
+    }
+
+    .humidity {
+        font-size: 20px;
+    }
+
+    .wind {
+        font-size: 20px;
+    }
+}
